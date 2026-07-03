@@ -1,34 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# fontzen
 
-## Getting Started
+Sistema de gestão de fontes tipográficas para desktop. Permite visualizar, instalar, desinstalar, apagar e pré-visualizar fontes instaladas no sistema, dando aos designers visibilidade sobre o que têm instalado e quanto espaço/memória cada fonte está a consumir.
 
-First, run the development server:
+## Objetivo do projeto
+
+Este é um projeto de prática, pensado para ir além do básico de CRUD de fontes. A ideia é usar o fontzen como terreno de experimentação: animações, novas métricas de uso, estatísticas de consumo de memória, ou qualquer outra informação relevante sobre fontes no sistema. O scope não é fixo — é para evoluir.
+
+## Funcionalidades
+
+- [ ] Listar fontes instaladas no sistema
+- [ ] Pré-visualizar uma fonte (preview com texto customizável)
+- [ ] Instalar novas fontes
+- [ ] Desinstalar fontes (remover do sistema sem apagar o ficheiro)
+- [ ] Apagar fontes (remover definitivamente)
+- [ ] Métricas de consumo (memória, número de fontes, tamanho em disco)
+- [ ] Animações / UI polida
+
+> Marca os itens à medida que forem implementados.
+
+## Stack
+
+_Por definir._ Preencher aqui a stack escolhida (linguagem, framework, forma de aceder ao sistema de fontes do SO, etc.) assim que estiver decidida.
+
+## Como correr o projeto
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# instruções de setup aqui, assim que existirem
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estrutura do projeto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+fontzen/
+├── src/
+├── README.md
+└── ...
+```
 
-## Learn More
+## Notas de desenvolvimento
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Gestão de fontes depende do SO (Windows/macOS/Linux têm APIs e pastas diferentes) — decidir cedo se o projeto vai ser multiplataforma ou focado num SO.
+- Ter cuidado com a diferença entre "desinstalar" (remover do sistema/registo) e "apagar" (remover o ficheiro) — são operações distintas e destrutivas de formas diferentes.
